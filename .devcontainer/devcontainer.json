@@ -7,6 +7,14 @@
 	"workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
 	"features": {
 		"ghcr.io/dotnet/aspire-devcontainer-feature/dotnetaspire:1": {}
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"jinxdash.prettier-rust",
+				"rust-lang.rust-analyzer"
+			]
+		}
 	}
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
